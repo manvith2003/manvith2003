@@ -14,7 +14,7 @@
 ### 🧑‍💻 About Me
 
 - 🌱 Open Source Contributor @ **stdlib** — 100+ PRs merged (C math & stats)
-- 🔭 AI Engineer @ **Adam-i Ventures** — AI-based stock prediction platform
+- 🔭 AI Engineer @ **Watermelon Software Inc** — AI-based stock prediction platform
 - 🛠️ Data Engineer @ **Vaighai Agro** — Azure data pipelines & AI-agent workflows
 - 📊 Ex-Business Analyst @ **Shipsy** — AI-powered logistics & shipment analytics
 - 💻 Software Developer @ **Granville Tech** — REST APIs & backend systems
