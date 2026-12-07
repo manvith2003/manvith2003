@@ -17,8 +17,6 @@
 - 🔭 AI Engineer @ **Watermelon Software Inc** — AI-based stock prediction platform
 - 🛠️ Ex-Data Engineer @ **Vaighai Agro** — Azure data pipelines & AI-agent workflows
 - 📊 Ex-Business Analyst @ **Shipsy** — AI-powered logistics & shipment analytics
-- 💻 Software Developer @ **Granville Tech** — REST APIs & backend systems
-- 💡 Into **LLMs, NLP, time-series forecasting & data engineering**
 - 🏆 Winner — GDSC WinterHacks Hackathon, IIIT Kottayam
 - 📫 Reach me: **manvith131250@gmail.com**
 
